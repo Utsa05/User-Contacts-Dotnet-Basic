@@ -1,0 +1,6 @@
+@user_CRUD_only_HostAddress = http://localhost:5025
+
+GET {{user_CRUD_only_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
